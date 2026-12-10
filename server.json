@@ -1,10 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "com.asdivigitals/free-seo-tools",
+  "name": "com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools",
   "title": "Asdivigitals Free SEO & AI Search Tools",
-  "description": "15 free SEO and AI search tools: AI search readiness audit, AI visibility check, robots.txt AI crawler check, AI citation check, GEO content score, Google Business Profile audit, and SEO ROI and budget calculators.",
+  "description": "15 free SEO and AI search tools: AI visibility, AI crawler access, GBP audit, SEO ROI calculators.",
   "version": "1.0.0",
   "websiteUrl": "https://www.asdivigitals.com/tools/how-our-tools-work#mcp",
+  "repository": {
+    "url": "https://github.com/M-Saad-Asif/asdivigitals-seo-tools-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
