@@ -4,6 +4,10 @@ A free, remote [Model Context Protocol](https://modelcontextprotocol.io) server 
 
 **Endpoint (Streamable HTTP):** `https://www.asdivigitals.com/api/mcp`
 
+[![Asdivigitals Free SEO & AI Search Tools MCP connector](https://glama.ai/mcp/connectors/com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools)
+
+Try it online, browse its tools and check its quality score on [Glama](https://glama.ai/mcp/connectors/com.asdivigitals/asdivigitals-free-seo-and-ai-search-tools).
+
 ## Add it to your AI client
 
 Add the endpoint above as a remote MCP server / custom connector in your client's settings. For clients that read a JSON config:
