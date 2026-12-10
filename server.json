@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.asdivigitals/free-seo-tools",
+  "title": "Asdivigitals Free SEO & AI Search Tools",
+  "description": "15 free SEO and AI search tools: AI search readiness audit, AI visibility check, robots.txt AI crawler check, AI citation check, GEO content score, Google Business Profile audit, and SEO ROI and budget calculators.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.asdivigitals.com/tools/how-our-tools-work#mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.asdivigitals.com/api/mcp"
+    }
+  ]
+}
